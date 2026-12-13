@@ -1,0 +1,11 @@
+repo:
+- '*'
+
+'@team/mobile':
+- 'adot_mobile/**/*'
+
+'@team/web':
+- 'adot_web/**/*'
+
+'@team/backend':
+- 'adot_backend/**/*'

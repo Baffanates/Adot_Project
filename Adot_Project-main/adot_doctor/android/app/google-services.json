@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "867517290135",
+    "project_id": "adot-doctor",
+    "storage_bucket": "adot-doctor.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:867517290135:android:ff0152a6c24987a501fbd2",
+        "android_client_info": {
+          "package_name": "com.example.adot_doctor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7D-52pjeEQ9LaXKsWvNNfWUQVFBnZ1Js"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

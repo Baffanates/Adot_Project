@@ -1,0 +1,46 @@
+class RouteNames {
+  // Authentication
+  static const String signupRoute = '/signup';
+  static const String loginRoute = '/login';
+  static const String additionalVitalsRoute = '/additionalVitals';
+  static const String forgotPasswordRoute = '/forgotPassword';
+  static const String resetPasswordRoute = '/resetPassword';
+  static const String otpRoute = '/otp';
+  static const String discoverInsight = '/discoverInsight';
+  static const String insightsRoute = '/insights';
+  static const String singleInsightRoute = '/insight';
+  static const String todaysInsightRoute = '/todaysInsight';
+  static const String getSavedInsightsRoute = '/savedInsights';
+  static const String insightsMainPageRoute = '/insightsMainPage';
+  static const String vitalsPageRoute = '/vitalsPage';
+  static const String contractionTimerRoute = '/contractionTimer';
+  static const String homePageRoute = '/homePage';
+  static const String contractionTimerListRoute = '/contractionTimerList';
+  static const String kickCounterRoute = '/kickCounter';
+  static const String emergencyContactsRoute = '/emergencyContacts';
+  static const String accountSettingsRoute = '/accountSettings';
+  static const String changePasswordPageRoute = '/changePassword';
+  static const String settingsPageRoute = '/settings';
+  static const String journal = '/journal';
+  static const String writeJournal = '/writeJournal';
+  static const String onboardingRoute = '/onboarding';
+  static const String journalListRoute = '/journalList';
+  static const String singleJouralRoute = '/singleJournal';
+  static const String termsAndConditionsRoute = '/termsAndConditions';
+  static const String privacyPolicyRoute = '/privacyPolicy';
+  static const String chatRoute = '/chat';
+  static const String aboutPageRoute = '/aboutPage';
+  static const String appointmentCalendar = '/appointmentCalendar';
+  static const String reminderRoute = '/reminder';
+  static const String notificationRoute = '/notifcation';
+  static const String medicationRoute = '/medication';
+  static const String appointmentRoute = '/appointment';
+  static const String feedbackRoute = '/feedback';
+  static const String quizIntroRoute = '/quizIntroPage';
+  static const String quizScoreRoute = '/quizScorePage';
+  static const String weightRoute = '/weightPage';
+  static const String sugarLevelRoute = '/suggarLevelPage';
+  static const String bloodPressureRoute = '/bloodPressurePage';
+  static const String quizRoute = '/quizPage';
+  static const String doctorInformationRoute = '/doctorInformationRoute';
+}

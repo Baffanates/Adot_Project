@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "786541205857",
+    "project_id": "adotmobile-8cd96",
+    "storage_bucket": "adotmobile-8cd96.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:786541205857:android:b68d5985b1bf67bb0d0d20",
+        "android_client_info": {
+          "package_name": "com.example.adot_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdW81ymuNINlj1abVq6ToRSU4R9dmYvJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:786541205857:android:fab9a00a868eafa90d0d20",
+        "android_client_info": {
+          "package_name": "org.a2sv.adot_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdW81ymuNINlj1abVq6ToRSU4R9dmYvJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

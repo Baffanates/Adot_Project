@@ -1,0 +1,170 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+      display: none;
+  }
+ /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+      -ms-overflow-style: none;  /* IE and Edge */
+      scrollbar-width: none;  /* Firefox */
+}
+}
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+
+
+.slick-slide {
+  transition: height 0.5s ease; 
+  height: 100% !important;
+} 
+.slick-list{
+
+  padding-top: 60px !important;
+  padding-bottom: 60px !important;
+}
+
+
+
+/* Additional styles for improved visuals */
+.slick-active {
+  opacity: 0.7;
+}
+.slick-center {
+  transform: scale(1.2); /* Adjust the scale factor as needed */
+  transition: transform 1s ease; /* Add a transition effect for smooth scaling */
+  height: 120% !important; /* Adjust the height of the main item */
+  opacity: 1;
+
+}
+.slick-list{
+  margin-left: 1%;
+  margin-right:1%;
+}
+.swiper-slide
+{
+
+  opacity: 0.7
+}
+.swiper-slide-active {
+  transform: scale(1.1) !important; /* Adjust the scale factor as needed */
+  transition: transform 1s ease; /* Add a transition effect for smooth scaling */
+  height: 120% !important; /* Adjust the height of the main item */
+  opacity: 1;
+}
+.group .is-splitted{
+  background-color: transparent !important; /* Use !important to override existing styles */
+  border: 1px solid #3490dc;
+  border-radius: 0.375rem;
+  padding: 1rem;
+}
+.swiper-button-prev, .swiper-button-next {
+  color: #C896BC !important; 
+  width: 5px !important;
+  height: 5px !important;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.5s ease-out forwards;
+}
+
+.animate-fade-in-down {
+  animation: fadeInDown 0.5s ease-out forwards;
+}
+.swiper-pagination-bullet
+{
+  background-color: #C896BC !important;
+
+}
+ephesisText {
+  font-family: 'Ephesis', cursive !important;
+  font-weight: 400;
+  font-style: normal;
+}
+.group:hover .group-hover\\:block {
+  display: block;
+}
+
+.group-hover\\:block {
+  display: none;
+}
+
+.relative.flex-col.items-center {
+  transition: all 0.3s ease-in-out;
+}
+
+.relative.flex-col.items-center:hover {
+  transform: translateY(-10px);
+}
+
+:root {
+  scroll-padding-top: 95px; 
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rotating-ring {
+  position: relative;
+  display: inline-block;
+}
+
+.rotating-ring::before {
+  content: '';
+  position: absolute;
+  top: 35%;
+  left: 40%;
+  width: calc(100% + 60px);
+  height: calc(100% + 60px);
+  margin-top: -50%;
+  margin-left: -50%;
+  border: 1px solid rgba(36, 161, 222, 0.1);
+  border-top-color: #24A1DE;
+  border-radius: 70%;
+  animation: rotate .1s linear infinite;
+}
+
+@media (min-width: 1020px) {
+  .rotating-ring::before {
+    display: none;
+  }
+}

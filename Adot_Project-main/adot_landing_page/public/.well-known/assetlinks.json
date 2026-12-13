@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "org.a2sv.adot_mobile",
+      "sha256_cert_fingerprints": [
+        "67:35:80:DE:1C:48:B8:AE:78:9F:D8:16:61:60:54:68:B5:91:7D:82:34:F8:61:71:FD:BC:9E:19:19:D4:E4:2E"
+      ]
+    }
+  }
+]

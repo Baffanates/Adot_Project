@@ -1,0 +1,6 @@
+final String weightInfo =
+    "Tracking your weight during pregnancy is vital to ensure both your and your baby's health. It's common to gain weight as your baby grows, but excessive weight gain can lead to complications. Our app helps you monitor your weight, offering guidance on a healthy range. Consistent tracking empowers you to maintain a healthy weight, reducing the risk of complications and ensuring a smoother pregnancy journey. ";
+final String bloodInfo =
+    "Blood pressure plays a critical role in monitoring your overall health during pregnancy. High blood pressure can lead to complications, so keeping it in check is essential. Our app helps you track your blood pressure, offering insights and tips on maintaining a healthy range. Regular monitoring ensures any issues can be addressed promptly, safeguarding your well-being and your baby's";
+final String sugarInfo =
+    'Maintaining stable blood sugar levels is especially important if you have gestational diabetes or pre-existing diabetes. Our app allows you to monitor your blood sugar, providing guidance on diet and lifestyle choices that can help regulate it. By tracking your blood sugar levels, you can reduce the risk of complications and enjoy a healthier pregnancy.';

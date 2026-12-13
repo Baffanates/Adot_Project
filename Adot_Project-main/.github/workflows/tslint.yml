@@ -1,0 +1,25 @@
+name: TypeScript Lint
+
+on:
+  push:
+    
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v2
+        with:
+          node-version: 18 # You can change this to your preferred Node.js version
+
+      - name: Install dependencies
+        working-directory: adot_backend
+        run: npm ci
+ 
+      - name: Run ESLint
+        working-directory: adot_backend
+        run: npm run eslint # Adjust this command to match your project setup

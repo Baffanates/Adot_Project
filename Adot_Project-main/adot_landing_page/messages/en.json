@@ -1,0 +1,155 @@
+{
+  "AboutHero": {
+    "title": "About Adot",
+    "desc": "Adot combines cutting-edge technology with medical expertise to address the maternal health challenges faced by African mothers. Our team of Ethiopian software engineers, electrical engineers, and medical doctors collaborates closely with senior advisors from Africa to Silicon Valley and Blue Health Ethiopia. Together, we develop innovative tools and resources, guaranteeing the highest care and support for mothers throughout their pregnancy and early parenthood journey."
+  },
+  "AdotTeam": {
+    "title": "Adot Team",
+    "desc": "The Adot team is dedicated to empowering parents. With backgrounds in healthcare, technology and parenting, we understand the needs of expectant and new families. We're committed to providing the highest quality resources and community experience."
+  },
+  "ErrorPage": {},
+  "FAQ": {
+    "title": "FAQ",
+    "q1": "How can I register on Adot?",
+    "a1": "To use the platform, download the Adot app. You can either sign up and fill in your information yourself or have your doctor register you and use those credentials to log in. Don’t forget to join our expectant parents' community on Telegram as well.",
+    "q2": "Is Adot free to use?",
+    "a2": "Yes, Adot is free to use. The platform aims to provide accessible support to expectant parents without any financial burden.",
+    "q3": "How do I connect with doctors?",
+    "a3": "Doctors use their version of Adot to track and monitor the mothers they have onboarded. Mothers can communicate with their doctors through a dedicated chat feature, allowing for seamless conversations and support.",
+    "q4": "How does Adot support community engagement?",
+    "a4": "Adot uses Telegram and other social media groups and channels to foster active interaction, allowing mothers to connect, share experiences, and receive advice and encouragement.",
+    "q5": "What is the vision of Adot for the future?",
+    "a5": "Adot’s vision is to alleviate pregnancy-related challenges across Africa, starting with Ethiopia. The platform aims to extend its support beyond pregnancy, providing continuous guidance during early parenthood as well as child care to ensure a joyful and informed journey for parents."
+  },
+  "Features": {
+    "title": "Features",
+    "desc": "Adot is packed with helpful motherhood companionship features including personalized tracking tools, guidance, and community support; empowering mothers and families every step of the way.",
+    "firstFeature": "Wellness Monitoring",
+    "firstFeatureDesc":"Track vital health metrics like weight, blood pressure, and blood sugar levels, as well as monitor baby's kicks, heart rate, and overall fetal health.",
+    "firstSub":"Weight, Blood Pressure & Sugar Level",
+    "secondFeature": "Supportive Network",
+    "secondFeatureDesc":"Connect with a community of expectant parents and medical professionals and share experiences for a nurturing and supportive pregnancy journey.",
+    "secondSub":"Telegram Community",
+    "thirdFeature": "Memories and Milestones",
+    "thirdFeatureDesc":"Capture and celebrate your pregnancy journey by recording important moments, tracking milestones, and creating lasting memories.",
+    "thirdSub":"Record Special Moments",
+    "fourthFeature": "Tailored Information",
+    "fourthFeatureDesc":"Receive personalized content and advice tailored to your stage of pregnancy, including health tips, nutritional guidance, and developmental insights.",
+    "fourthSub":"Personalized Information",
+    "fifthFeature": "Timely Notifications",
+    "fifthFeatureDesc":"Stay on track with personalized reminders for appointments and medication ensuring a smooth and well-managed pregnancy journey.",
+    "fifthSub":"Stay Up-to-Date Always",
+    "sixthFeature": "Fetal Growth Milestones",
+    "sixthFeatureDesc":"Stay informed about your baby's development with detailed insights into fetal growth milestones, including size, weight, and key developmental stages throughout your pregnancy.",
+    "sixthSub":"Chart Baby’s Progress",
+
+    "insightTitle": "Insights",
+    "insightDesc": "Adot's insights feature delivers personalized blog articles for expectant and new mothers. Articles are recommended based on pregnancy stage or children age, delivering relevant information on health changes, baby/child development, self-care and more. Whether preparing for your first child or growing your family, Adot's insights keep the whole maternal community up-to-date with information specific to their unique motherhood journey.",
+    "journalTitle": "Journal",
+    "journalDesc": "The Adot journal allows mothers to document their private pregnancy experience with daily entries. Recording reflections empowers women and supports mental well-being during this life change. It builds a personalized diary to look back on.",
+    "medTitle": "Tracking Tools",
+    "medDesc": "Stay on top of your health essentials with Adot. Effortlessly track your weight, manage your medications, and never miss a medical appointment again. Our friendly platform makes monitoring your health simple and stress-free, ensuring you have the support to take control of your wellness journey with confidence and ease."
+  },
+  "Footer": {
+    "contactUs": "Contact Us",
+    "subtitle": "We welcome any of your comments and suggestions. Please feel free to contact us.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Submit"
+  },
+  "GetTheApp": {
+    "download": "Download",
+    "subtitle": "Your motherhood adventure starts here.",
+    "getApp": "Get the app",
+    "ltitle": "Adot",
+    "app":"app for",
+    "free": "Free"
+  },
+  "Hero": {
+    "title": "Adot:",
+    "ltitle": "Adot",
+    "subtitle":"Your maternity companion",
+    "your":"Your",
+    "maternity":"Maternity",
+    "companion":"Companion",
+    "desc": "Navigate motherhood with Adot. Get advices from doctors, touching stories from moms like you, and personalized recommendations to support you through every milestone.",
+    "getApp": "Get the app",
+    "belief": "OUR BELIEF",
+    "learn": "Learn more",
+    "contact": "Contact Us",
+    "quote":"We're not just transforming the motherhood journey, We're saving lives!"
+  },
+  "Navbar": {
+    "home": "Home",
+    "features": "Features",
+    "whyAdot": "Why Adot",
+    "faq": "FAQ",
+    "about": "About",
+    "getApp": "Get the app"
+
+  },
+  "OurMission": {
+    "title": "Our Mission",
+    "desc": "Adot’s mission is to end preventable maternal deaths in Africa by connecting mothers with medical professionals and essential resources. We empower mothers through personalized health tracking, vital maternal health information, and a supportive community, ensuring every pregnancy journey is safe, informed, and nurturing."
+  },
+  "OurVision": {
+    "title": "Our Vision",
+    "desc": "Adot envisions a future where every African mother experiences a safe and informed pregnancy journey. We strive to extend our support beyond pregnancy, accompanying parents through early parenthood with comprehensive resources and community support."
+  },
+  "TeamCard": {
+    "Adona Tesfaye": "Adona Tesfaye",
+    "Yeabkalu Assefa": "Yeabkalu Assefa",
+    "Tigist Shiferaw": "Tigist Shiferaw",
+    "Fitsum Sileshi": "Fistum Sileshi",
+    "Henok Mitku": "Henok Mitku",
+    "Abel Abate": "Abel Abate",
+    "Ruth Getachew": "Ruth Getachew",
+    "Project Leader": "Project Leader",
+    "Deputy Project Leader": "Deputy Project Leader",
+    "Backend Developer": "Backend Developer",
+    "Mobile Developer": "Mobile Developer",
+
+    "Adona's Description": "I am a passionate software developer fully immersed in the world of front-end development. Through diverse projects, I have honed my talents and acquired crucial skills like problem-solving, leadership, and adaptability. These abilities have enabled me to excel in dynamic work environments and effectively guide my team.",
+    "Yeabkalu's Description": "A recent software engineering graduate with an interest in backend development and machine learning.",
+    "Tigist's Description": "Recently graduated Electrical and Computer Engineer who is disciplined, energetic, and proactive. Always eager to learn new things.",
+    "Fistum's Description": "She is passionate about problem-solving, web development, and enjoys learning new things.",
+    "Henok's Description": "He believes in the power of technology to connect people and improve lives fuels his passion to create positive change in the world.",
+    "Abel's Description": "Abel is a hardworking and self-motivated developer passionate about crafting applications and tackling complex problem-solving challenges. His is known for taking strong initiative and possessing an unwavering desire to thrive in demanding environments.",
+    "Ruth's Description": "She is passionate about problem-solving, web development, and enjoys learning new things."
+  },
+  "WhyAdot": {
+    "title": "Why do Mothers use Adot?",
+    "description": "Mothers choose Adot for its comprehensive and supportive approach to pregnancy care, integrating technology with medical expertise.",
+    
+    "first": "Easy Use",
+    "firstDesc": "Using this application is very simple for all people at any age.",
+    
+    "second": "Community Support",
+    "secondDesc": "Access our community of mothers on all days of the week at all hours.",
+    "third": "Quick Access",
+    "thirdDesc": "Quick access to the doctors and medical services you want.",
+    
+    "firstReason": "Active Community",
+    "firstSubtitle": "Engage with others.",
+    "secondReason": "Credible Information",
+    "secondSubtitle": "Trustworthy health guidance.",
+    "thridReason": "User-Friendly Experience",
+    "thridSubtitle": "Easy to use.",
+    "fourthReason": "Sustainable Access to Doctors",
+    "fourthSubtitle": "Consistent medical support.",
+    "fifthReason": "Locally Relevant Content",
+    "fifthSubtitle": "Culturally tailored resources.",
+    "sixthReason": "AI Support",
+    "sixthSubtitle": "Chatbot for assistance."
+  },
+  "JoinTelegram": {
+    "Description": "Join our Telegram community to get answers for your questions from our doctors & support from other moms.",
+    "link": "@adot_life"
+  },
+  "Partners": {
+    "title": "Our Partners",
+    "blueHealth": "Blue Health Ethiopia",
+    "desc": "Blue Health Ethiopia is a medical consultancy company founded by medical doctors of Haramaya University graduatesand an experienced computer engineer. The company is founded as a social enterprise with the aim of promoting preventive medicine by which we lead the road to future healthcare."
+  }
+}
